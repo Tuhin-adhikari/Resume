@@ -7,7 +7,7 @@ This is built during the internship in **Aadi Foundation**
 
 ## 🌐 Live Demo
 You can view the live version here:  
-👉 [Tuhin's Resume](#) https://github.com/Tuhin-adhikari
+👉 [Tuhin' Resume](#) https://tuhinresume.netlify.app
 
 ---
 
